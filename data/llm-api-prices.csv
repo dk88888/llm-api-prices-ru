@@ -1,0 +1,26 @@
+vendor,company,model,api_id,currency,input_per_1m,cached_input_per_1m,output_per_1m,typical_batch_rub,promo_until,after_promo_input_per_1m,after_promo_cached_input_per_1m,after_promo_output_per_1m,checked,source,page
+claude,Anthropic,Claude Fable 5.2,,USD,8.0,0.2,40.0,2975.82,,,,,2026-11-24,https://platform.claude.com/docs/en/about-claude/pricing,https://ai-agentura.ru/llm-prices/claude/
+claude,Anthropic,Claude Opus 5.5,claude-opus-5-5,USD,4.0,0.2,20.0,1487.91,,,,,2026-11-24,https://platform.claude.com/docs/en/about-claude/pricing,https://ai-agentura.ru/llm-prices/claude/
+claude,Anthropic,Claude Sonnet 5.5,claude-sonnet-5-5,USD,2.0,0.1,10.0,743.96,,,,,2026-11-24,https://platform.claude.com/docs/en/about-claude/pricing,https://ai-agentura.ru/llm-prices/claude/
+claude,Anthropic,Claude Haiku 5.5,claude-haiku-5-5,USD,0.1,0.01,0.5,37.2,,,,,2026-11-24,https://platform.claude.com/docs/en/about-claude/pricing,https://ai-agentura.ru/llm-prices/claude/
+openai,OpenAI,GPT-6.2 Astra,gpt-6.2-astra,USD,8.0,0.4,40.0,2975.82,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+openai,OpenAI,GPT-6.2 Sol,gpt-6.2-sol,USD,2.0,0.1,10.0,743.96,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+openai,OpenAI,GPT-6 Astra,gpt-6-astra,USD,10.0,1.0,50.0,3719.78,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+openai,OpenAI,GPT-6.1 Sol,gpt-6.1-sol,USD,2.0,0.1,10.0,743.96,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+openai,OpenAI,GPT-6.1 Terra,gpt-6.1-terra,USD,1.0,0.05,5.0,371.98,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+openai,OpenAI,GPT-6 Luna,gpt-6-luna,USD,0.1,0.01,0.5,37.2,,,,,2026-11-24,https://developers.openai.com/api/docs/pricing,https://ai-agentura.ru/llm-prices/openai/
+gemini,Google,Gemini 4 Carbon,gemini-4-carbon,USD,2.0,0.1,10.0,743.96,2026-11-30,4.0,0.2,20.0,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+gemini,Google,Gemini 4 Argon,gemini-4-argon,USD,2.0,0.1,10.0,743.96,2026-11-30,4.0,0.2,20.0,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+gemini,Google,Gemini 4 Hydrogen,gemini-4-hydrogen,USD,1.5,0.075,7.5,557.97,,,,,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+gemini,Google,Gemini 3.1 Pro (preview),gemini-3.1-pro-preview,USD,2.0,0.2,12.0,826.62,,,,,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+gemini,Google,Gemini 3.8 Flash,gemini-3.8-flash,USD,0.75,0.075,3.75,278.98,2026-12-31,1.5,0.15,7.5,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+gemini,Google,Gemini 3.5 Flash-Lite,gemini-3.5-flash-lite,USD,0.3,0.03,2.5,152.92,,,,,2026-11-24,https://aistudio.google.com/docs/pricing,https://ai-agentura.ru/llm-prices/gemini/
+deepseek,DeepSeek,DeepSeek V4 Pro,deepseek-v4-pro,USD,1.32,0.044,3.96,381.9,,,,,2026-11-24,https://api-docs.deepseek.com/quick_start/pricing/,https://ai-agentura.ru/llm-prices/deepseek/
+deepseek,DeepSeek,DeepSeek V4.1 Flash,deepseek-flash,USD,0.3,0.006,1.2,99.19,,,,,2026-11-24,https://api-docs.deepseek.com/quick_start/pricing/,https://ai-agentura.ru/llm-prices/deepseek/
+russian,Яндекс,YandexGPT Pro 5.1,,RUB,800,800,800,2000.0,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Яндекс,Alice AI LLM,,RUB,500,500,1200,1600.0,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Яндекс,Alice AI LLM Flash,,RUB,100,25,200,300.0,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Сбер,GigaChat Ultra,,RUB,96.2214,,288.6032,336.74,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Сбер,GigaChat 2 Max,GigaChat-2-Max,RUB,569.3374,,569.3374,1423.34,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Сбер,GigaChat 3 Pro,,RUB,73.0292,,176.3876,234.25,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
+russian,Сбер,GigaChat 3 10B,GigaChat3-10B-A1.8B,RUB,12.2,,12.2,30.5,,,,,2026-11-24,https://aistudio.yandex.ru/docs/ru/ai-studio/pricing,https://ai-agentura.ru/llm-prices/russian/
